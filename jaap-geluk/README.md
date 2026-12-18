@@ -54,3 +54,4 @@ Alleen beelden die toch al openbaar worden. Geen interne of vertrouwelijke besta
 
 ## Notities en afspraken
 - 2026-12-02 – Profiel aangemaakt. Sinterklaaspost staat als concept in Buffer, voorstel: vrijdag 5 december 09:00.
+- 2026-12-18 – Serie van 6 posts over Kraakheldere Karel als concept in Buffer (tekst). Beelden staan in `2026-12/jaap-linkedin-karel-1..6-*-staand.png`, nog toevoegen zodra Buffer-uploads werken. QR-codes op foto's van stolpen altijd onleesbaar maken (persoonlijke codes van ontvangers).
